@@ -1,2 +1,2 @@
 -- Navigation by auxiliary route
-app-bottom-sheet-view
+this.router.navigateByUrl('/home/(home:users)');
